@@ -9,5 +9,6 @@ public class InstagramProfileDto {
 
     private long followersCount;
     private long mediaCount;
+    private long reach;
     private String id;
 }
